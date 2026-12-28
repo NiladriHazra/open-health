@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <profileable android:shell="true" />
+        <!-- Shell-only, isolated sample flow. Never acquires account or health permissions. -->
+        <activity
+            android:name=".OnboardingReviewActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:process=":onboarding_review"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.WatchTracker" />
+        <activity android:name=".SourceCheckActivity" android:exported="false" android:theme="@style/Theme.WatchTracker" />
+        <activity android:name=".TodayPreviewActivity" android:exported="true"
+            android:windowSoftInputMode="adjustResize" android:theme="@style/Theme.WatchTracker" />
+        <!-- Debug-only atom playground: adb shell am start -n dev.watchtracker/.ui.atom.AtomPlaygroundActivity -->
+        <activity
+            android:name=".ui.atom.AtomPlaygroundActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WatchTracker" />
+    </application>
+</manifest>

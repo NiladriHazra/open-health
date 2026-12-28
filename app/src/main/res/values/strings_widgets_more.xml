@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_hydration_label">Hydration</string>
+    <string name="widget_hydration_description">Water today against your goal, with a button to log a glass.</string>
+    <string name="widget_energy_label">Today’s food</string>
+    <string name="widget_macro_label">Macro balance</string>
+    <string name="widget_goals_label">Nutrition goals</string>
+    <string name="widget_goals_description">Seven days of logged calories and progress toward your own macro goals.</string>
+    <string name="widget_macro_description">Calories, fat, carbs and protein logged today.</string>
+    <string name="widget_net_label">Net energy</string>
+    <string name="widget_net_description">Calories eaten minus calories burned today.</string>
+    <string name="widget_energy_description">Calories and macros with shortcuts to log a meal.</string>
+    <string name="widget_morning_label">Energy Bank</string>
+    <string name="widget_morning_description">Your morning score and the last seven mornings from the same source.</string>
+    <string name="widget_health_label">Health Monitor</string>
+    <string name="widget_health_description">Last night\'s vitals against your normal range.</string>
+</resources>

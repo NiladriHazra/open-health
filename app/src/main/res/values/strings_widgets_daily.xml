@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_sleep_label">Sleep</string>
+    <string name="widget_sleep_description">Last night: time asleep, bedtime and your sleep stages.</string>
+    <string name="widget_stress_label">Stress</string>
+    <string name="widget_stress_description">Your latest stress level and how today has gone.</string>
+    <string name="widget_activity_label">Activity</string>
+    <string name="widget_activity_description">Steps against your goal, with active calories and distance.</string>
+    <string name="widget_atom_label">Atom</string>
+    <string name="widget_atom_description">Atom\'s read on your day and what to focus on.</string>
+    <string name="widget_quicklog_label">Water and Caffeine</string>
+    <string name="widget_quicklog_description">Today\'s water and caffeine, with a button to log each.</string>
+    <string name="widget_medicine_label">Medicines</string>
+    <string name="widget_medicine_description">Your next dose, with a button to mark it taken.</string>
+    <string name="widget_bioage_label">Biological Age</string>
+    <string name="widget_bioage_description">Your biological age from the last 30 days, and what moves it.</string>
+</resources>

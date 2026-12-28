@@ -1,0 +1,11 @@
+{
+  "name": "invite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "description": "Public invite page for OpenWatch friend links: shows the username and opens the app. Looks nothing up.",
+  "engines": {
+    "node": ">=22"
+  }
+}

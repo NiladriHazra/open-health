@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static preview for launchers that don't support previewLayout (Android 11 and below). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="250dp" android:height="120dp" android:drawable="@drawable/widget_bg" />
+    <item android:width="64dp" android:height="64dp" android:left="18dp" android:top="20dp" android:gravity="top|left" android:drawable="@drawable/widget_ring_sleep" />
+    <item android:width="64dp" android:height="64dp" android:left="93dp" android:top="20dp" android:gravity="top|left" android:drawable="@drawable/widget_ring_recovery" />
+    <item android:width="64dp" android:height="64dp" android:left="168dp" android:top="20dp" android:gravity="top|left" android:drawable="@drawable/widget_ring_strain" />
+</layer-list>

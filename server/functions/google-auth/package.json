@@ -1,0 +1,14 @@
+{
+  "name": "google-auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "description": "Verifies a Google ID token, finds or creates the matching Appwrite user, moves an anonymous user's rows over, and returns a custom session token.",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "google-auth-library": "11.1.0"
+  }
+}

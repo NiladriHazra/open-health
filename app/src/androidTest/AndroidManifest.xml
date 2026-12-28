@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SourceCheckInstrumentation is the default. To render widgets with sample data:
+     ./gradlew :app:installDebugAndroidTest -PrenderWidgets
+     adb shell am instrument -w dev.watchtracker.test/dev.watchtracker.widget.WidgetRenderInstrumentation -->
+<manifest />

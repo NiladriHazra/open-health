@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+.claude/
+# Samsung Health Sensor SDK: its license forbids redistribution; download it from developer.samsung.com.
+/wear/libs/*.aar
+
+# Samsung Health Data SDK: same rule.
+/app/libs/*.aar
+*.jks
+*.keystore
+.env*
+node_modules/

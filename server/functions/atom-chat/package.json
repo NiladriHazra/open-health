@@ -1,0 +1,14 @@
+{
+  "name": "atom-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "description": "Atom coach: assembles a budgeted context from the user's memory graph and data, replies, then updates memory.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

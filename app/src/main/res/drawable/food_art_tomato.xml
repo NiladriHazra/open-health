@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="44dp" android:height="44dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:pathData="M10,54a23,4.4 0,1 0,46,0a23,4.4 0,1 0,-46,0Z" android:fillColor="#18481207" />
+    <path android:pathData="M15.75,54a17.25,3.168 0,1 0,34.5,0a17.25,3.168 0,1 0,-34.5,0Z" android:fillColor="#25481207" />
+    <path android:pathData="M30,12C42,9 54,13 58,24C63,37 55,52 41,55C26,59 12,54 6,42C2,33 4,21 12,16C18,12 23,11 30,12Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="20" android:centerY="22" android:gradientRadius="40">
+                <item android:offset="0" android:color="#FF994C" />
+                <item android:offset="0.25" android:color="#FF5327" />
+                <item android:offset="0.5" android:color="#EB2614" />
+                <item android:offset="0.75" android:color="#B01710" />
+                <item android:offset="1" android:color="#7D110A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M30,16C40,10 48,14 52,18C46,15 41,15 38,18C43,20 48,25 48,32C48,44 38,54 25,54C13,52 6,43 6,33C7,22 16,16 30,16Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="18" android:centerY="24" android:gradientRadius="34">
+                <item android:offset="0" android:color="#FFA355" />
+                <item android:offset="0.25" android:color="#FF6636" />
+                <item android:offset="0.5" android:color="#F9341C" />
+                <item android:offset="0.75" android:color="#DC160E" />
+                <item android:offset="1" android:color="#A5100D" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M37,18Q45,14 51,20C60,31 54,43 46,48C49,41 54,26 37,18Z" android:fillColor="#69FF5325" />
+    <path android:pathData="M9,35Q13,47 26,51Q14,50 9,35Z" android:fillColor="#88FF8E4F" />
+    <path android:pathData="M14,23C17,19 23,19 24,21C25,23 21,23 18,26C15,29 14,33 11,31Q9,29 14,23Z" android:fillColor="#C9FFF0BC" />
+    <path android:pathData="M25,21a2,1.4 0,1 0,4,0a2,1.4 0,1 0,-4,0Z" android:fillColor="#90FFE7A5" />
+    <path android:pathData="M52,23Q55,27 55,31M45,50Q41,53 35,53" android:fillColor="#00000000" android:strokeColor="#76FFAA62" android:strokeWidth="1.4" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:pathData="M26,16Q19,13 15,16L23,17L18,23L30,19L34,25L37,19L45,20L39,15L34,13Z" android:fillColor="#744B1104" />
+    <path android:pathData="M31,13Q23,7 15,10L25,15Q17,14 12,19Q21,16 27,18Q23,20 22,26Q28,20 33,18Q38,20 41,24Q41,20 37,17L49,17Q45,12 37,13L41,8Q35,9 31,13Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="24" android:startY="9" android:endX="30" android:endY="22">
+                <item android:offset="0" android:color="#92B832" />
+                <item android:offset="0.333" android:color="#588C12" />
+                <item android:offset="0.667" android:color="#2B620B" />
+                <item android:offset="1" android:color="#184007" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M29,15Q31,10 29,6Q30,3 34,5Q37,8 33,16Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="29" android:startY="9" android:endX="35" android:endY="11">
+                <item android:offset="0" android:color="#CDEE5A" />
+                <item android:offset="0.5" android:color="#629123" />
+                <item android:offset="1" android:color="#31570B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M18,11L27,15M26,21L31,17M36,15L43,15M31,7L31,11" android:fillColor="#00000000" android:strokeColor="#9BE0EC65" android:strokeWidth="1.2" android:strokeLineCap="round" android:strokeLineJoin="round" />
+</vector>

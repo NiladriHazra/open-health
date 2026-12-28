@@ -1,0 +1,6 @@
+<resources>
+    <color name="background">#FF0B0E11</color>
+    <color name="ic_launcher_background">#FF0B0E11</color>
+    <color name="launch_surface">#FFF7F8FA</color>
+    <color name="launch_text">#FF141519</color>
+</resources>

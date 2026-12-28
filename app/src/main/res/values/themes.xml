@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.WatchTracker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch_surface</item>
+        <item name="android:statusBarColor">@color/launch_surface</item>
+        <item name="android:navigationBarColor">@color/launch_surface</item>
+    </style>
+</resources>

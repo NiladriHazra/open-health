@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Open Health</string>
+    <string name="widget_today_label">Today</string>
+    <string name="widget_today_description">Sleep, recovery and strain at a glance</string>
+    <string name="widget_recovery_label">Recovery</string>
+    <string name="widget_recovery_description">Today\'s recovery with HRV and resting heart rate</string>
+    <string name="widget_stats_label">Daily stats</string>
+    <string name="widget_stats_description">Steps, resting heart rate, HRV and sleep</string>
+</resources>

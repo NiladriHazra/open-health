@@ -1,0 +1,14 @@
+{
+  "name": "social",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/main.js",
+  "description": "Friends for OpenWatch: usernames, contact matching, requests, per-friend sharing, daily summaries, challenges and nudges.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

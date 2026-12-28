@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <!-- A dumbbell, tilted: bar, inner plates, outer plates -->
+    <group android:pivotX="48" android:pivotY="48" android:rotation="-32">
+        <path android:fillColor="#B9BEC7" android:pathData="M26,45h44v6h-44z" />
+        <path android:fillColor="#5B626E" android:pathData="M23,30h6a3,3 0,0 1,3 3v30a3,3 0,0 1,-3 3h-6a3,3 0,0 1,-3 -3v-30a3,3 0,0 1,3 -3z" />
+        <path android:fillColor="#5B626E" android:pathData="M67,30h6a3,3 0,0 1,3 3v30a3,3 0,0 1,-3 3h-6a3,3 0,0 1,-3 -3v-30a3,3 0,0 1,3 -3z" />
+        <path android:fillColor="#8A919D" android:pathData="M14,37h3v22h-3a3,3 0,0 1,-3 -3v-16a3,3 0,0 1,3 -3z" />
+        <path android:fillColor="#8A919D" android:pathData="M79,37h3a3,3 0,0 1,3 3v16a3,3 0,0 1,-3 3h-3z" />
+    </group>
+</vector>

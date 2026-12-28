@@ -1,0 +1,12 @@
+HSPLdev/watchtracker/MainActivity;->**(**)**
+HSPLdev/watchtracker/MainActivityKt;->**(**)**
+HSPLdev/watchtracker/MainActivityKt**;->**(**)**
+HPLdev/watchtracker/ui/**;->**(**)**
+HPLdev/watchtracker/domain/**;->**(**)**
+HPLio/github/neoruaa/glasmio/**;->**(**)**
+HPLandroidx/compose/runtime/**;->**(**)**
+HPLandroidx/compose/ui/**;->**(**)**
+HPLandroidx/compose/foundation/**;->**(**)**
+HPLandroidx/compose/animation/**;->**(**)**
+HPLandroidx/compose/material3/**;->**(**)**
+HPLkotlinx/coroutines/**;->**(**)**

@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.neoruaa.glasmio",
+    "module": "glasmio-icons",
+    "version": "0.1.7-ld.53cd0dd45f6c.20261223142013",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "glasmio-icons-0.1.7-ld.53cd0dd45f6c.20261223142013.aar",
+          "url": "glasmio-icons-0.1.7-ld.53cd0dd45f6c.20261223142013.aar",
+          "size": 247760,
+          "sha512": "fe2fcd5f8863139696cf9c39d3db5e17efb4a08e2d0ec894264630dfd1e6128fb7d51d5b58fd27763a7fddeefdf6f11697453cf9aa6b0952109e1a0bfc288150",
+          "sha256": "fca482dcd49fdb119535f8043664b224a286dbee4983846e9a24eef2ea9663bc",
+          "sha1": "fcdbd5c1f057f6461f2339fa28c67696f92d2772",
+          "md5": "f88a8e736aa086a982df23245154aea9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-extended"
+        },
+        {
+          "group": "io.github.nevodev",
+          "module": "sfcompose",
+          "version": {
+            "strictly": "[0.1.2]",
+            "requires": "[0.1.2]"
+          },
+          "excludes": [
+            {
+              "group": "androidx.compose",
+              "module": "compose-bom"
+            }
+          ]
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.12.1"
+          }
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "glasmio-icons-0.1.7-ld.53cd0dd45f6c.20261223142013.aar",
+          "url": "glasmio-icons-0.1.7-ld.53cd0dd45f6c.20261223142013.aar",
+          "size": 247760,
+          "sha512": "fe2fcd5f8863139696cf9c39d3db5e17efb4a08e2d0ec894264630dfd1e6128fb7d51d5b58fd27763a7fddeefdf6f11697453cf9aa6b0952109e1a0bfc288150",
+          "sha256": "fca482dcd49fdb119535f8043664b224a286dbee4983846e9a24eef2ea9663bc",
+          "sha1": "fcdbd5c1f057f6461f2339fa28c67696f92d2772",
+          "md5": "f88a8e736aa086a982df23245154aea9"
+        }
+      ]
+    }
+  ]
+}

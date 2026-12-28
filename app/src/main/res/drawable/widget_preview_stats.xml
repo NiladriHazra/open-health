@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="250dp" android:height="64dp" android:drawable="@drawable/widget_bg" />
+    <item android:width="54dp" android:height="48dp" android:left="8dp" android:top="8dp" android:gravity="top|left" android:drawable="@drawable/widget_cell_bg" />
+    <item android:width="54dp" android:height="48dp" android:left="68dp" android:top="8dp" android:gravity="top|left" android:drawable="@drawable/widget_cell_bg" />
+    <item android:width="54dp" android:height="48dp" android:left="128dp" android:top="8dp" android:gravity="top|left" android:drawable="@drawable/widget_cell_bg" />
+    <item android:width="54dp" android:height="48dp" android:left="188dp" android:top="8dp" android:gravity="top|left" android:drawable="@drawable/widget_cell_bg" />
+</layer-list>

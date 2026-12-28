@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Cutouts retain the strap overlap, woven stripe and snap at themed-icon sizes. -->
+    <path android:fillColor="#FF000000" android:fillType="evenOdd"
+        android:pathData="M54,35 C43,22 27,31 27,44 C27,54 35,62 49,76 Q54,81 59,76 C73,62 81,54 81,44 C81,31 65,22 54,35 Z
+            M54,45 C48,37 37,35 37,45 C37,50 43,55 54,65 C65,55 71,50 71,45 C71,35 60,37 54,45 Z
+            M51,71.5 a3,3 0,1 0,6,0 a3,3 0,1 0,-6,0 Z
+            M57.5,64.5 L59.5,62.5 L64,67 L62,69 Z" />
+</vector>
